@@ -40,15 +40,6 @@
     # affinity
     affinity-nix.url = "github:mrshmllow/affinity-nix";
 
-    # solidcraft
-    solidcraft.url = "github:bherbruck/solidcraft";
-
-    # designcraft
-    designcraft = {
-      url = "github:storytold/designcraft";
-      inputs.nixpkgs.follows = "unstable";
-    };
-
     # emacs
     emacs-overlay.url = "github:nix-community/emacs-overlay";
   };

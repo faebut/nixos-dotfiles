@@ -228,6 +228,9 @@
       # crush
       waybar
       pdfcraft
+      vectorcraft
+      photocraft
+      designcraft
     ]);
 
   # basic configuration of git, please change to your own

@@ -93,6 +93,23 @@
         "type": "github"
       }
     },
+    "craft-fonts": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791295400,
+        "narHash": "sha256-e+6HpOYoAFTh6mNfGBBw2njnBzcE8W8+Jybv1+dKOCA=",
+        "owner": "storytold",
+        "repo": "craft-fonts",
+        "rev": "abb83316d96aa59c1cf64784289e378fe9fa5695",
+        "type": "github"
+      },
+      "original": {
+        "owner": "storytold",
+        "repo": "craft-fonts",
+        "rev": "abb83316d96aa59c1cf64784289e378fe9fa5695",
+        "type": "github"
+      }
+    },
     "crane": {
       "locked": {
         "lastModified": 1793836618,
@@ -105,6 +122,27 @@
       "original": {
         "owner": "ipetkov",
         "repo": "crane",
+        "type": "github"
+      }
+    },
+    "designcraft": {
+      "inputs": {
+        "craft-fonts": "craft-fonts",
+        "nixpkgs": [
+          "unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795923668,
+        "narHash": "sha256-2jMHZIWfaVSOvNo6aAtwroZEg4bN8ofYPl4pqlz8IZk=",
+        "owner": "storytold",
+        "repo": "designcraft",
+        "rev": "336b668377512e57d52362d8c0ed37ec3920e61e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "storytold",
+        "repo": "designcraft",
         "type": "github"
       }
     },
@@ -842,6 +880,7 @@
     "root": {
       "inputs": {
         "affinity-nix": "affinity-nix",
+        "designcraft": "designcraft",
         "emacs-overlay": "emacs-overlay",
         "home-manager": "home-manager",
         "hyprland": "hyprland",

@@ -3,6 +3,7 @@
   pkgs,
   unstablePkgs,
   lib,
+  inputs,
   ...
 }: {
   home.username = "faebut";
@@ -230,8 +231,10 @@
       pdfcraft
       vectorcraft
       photocraft
-      designcraft
-    ]);
+    ])
+    ++ [
+      inputs.designcraft.packages.${pkgs.stdenv.hostPlatform.system}.designcraft
+    ];
 
   # basic configuration of git, please change to your own
   programs.git = {

@@ -63,6 +63,7 @@
     filen-cli-overlay = final: prev: {
       filen-cli = prev.callPackage ./pkgs/filen-cli/package.nix {};
       htmx-lsp = prev.callPackage ./pkgs/htmx-lsp/package.nix {};
+      keebart-studio = prev.callPackage ./pkgs/keebart-studio/package.nix {};
     };
   in {
     nixosConfigurations.nixpad1 = nixpkgs.lib.nixosSystem {

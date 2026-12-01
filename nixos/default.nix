@@ -165,11 +165,12 @@
     # keyboard
     qmk
     vial
+    keebart-studio
   ];
 
   # QMK/Vial keyboard support
   hardware.keyboard.qmk.enable = true;
-  services.udev.packages = with pkgs; [vial];
+  services.udev.packages = with pkgs; [vial keebart-studio];
 
   # Virtualization with libvirt/KVM
   virtualisation.libvirtd = {

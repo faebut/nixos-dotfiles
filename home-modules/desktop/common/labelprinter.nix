@@ -3,7 +3,7 @@
     name = "print-red";
     runtimeInputs = with pkgs; [
       inkscape
-      python3Packages.brother-ql
+      python312Packages.brother-ql
       coreutils
     ];
     text = ''

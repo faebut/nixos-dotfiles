@@ -28,6 +28,13 @@
   # gnome-keyring for secret storage (filen, etc.)
   services.gnome.gnome-keyring.enable = true;
 
+  # fingerprint reader for hyprlock only (not login)
+  services.fprintd.enable = true;
+  security.pam.services.hyprlock.fprintAuth = true;
+  security.pam.services.sudo.fprintAuth = false;
+  security.pam.services.ly.fprintAuth = false;
+  security.pam.services.ly.enableGnomeKeyring = true;
+
   # packages
 
   environment.systemPackages = with pkgs; [

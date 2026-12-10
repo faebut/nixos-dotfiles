@@ -181,7 +181,7 @@
       tmuxifier # tmux session management
 
       # auth
-      gcr
+      gcr_4
       age-plugin-yubikey
 
       # proglang
@@ -271,6 +271,7 @@
   # GTK theme and icons configured per-desktop in desktop/hyprland or desktop/gnome
 
   home.pointerCursor = {
+    enable = true;
     name = "Hackneyed";
     package = pkgs.hackneyed;
     size = 48;

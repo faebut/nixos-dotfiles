@@ -5,24 +5,24 @@
 }: let
   luna-modeler = pkgs.appimageTools.wrapType2 {
     pname = "luna-modeler";
-    version = "14.0.1";
+    version = "15.0.0";
     src = pkgs.fetchurl {
-      url = "https://www.datensen.com/downloads/Luna%20Modeler-14.0.1-x86_64.AppImage";
-      name = "luna-modeler-14.0.1.AppImage";
-      hash = "sha256-/IcoFXdOcr7fzomeYuDlVJRbu5mF88jXl6I7qbz4LZ0=";
+      url = "https://www.datensen.com/downloads/Luna%20Modeler-15.0.0-x86_64.AppImage";
+      name = "luna-modeler-15.0.0.AppImage";
+      hash = "sha256-v2LuxuGdAZkBsZhwrQu/I0AGdOtzN+ALyeKaWb/ni3o=";
     };
     extraPkgs = pkgs:
       with pkgs; [
         # Add any additional dependencies if needed
       ];
     extraInstallCommands = let
-      contents = pkgs.appimageTools.extractType2 {
+      contents = pkgs.appimageTools.extract {
         pname = "luna-modeler";
-        version = "14.0.1";
+        version = "15.0.0";
         src = pkgs.fetchurl {
-          url = "https://www.datensen.com/downloads/Luna%20Modeler-14.0.1-x86_64.AppImage";
-          name = "luna-modeler-14.0.1.AppImage";
-          hash = "sha256-/IcoFXdOcr7fzomeYuDlVJRbu5mF88jXl6I7qbz4LZ0=";
+          url = "https://www.datensen.com/downloads/Luna%20Modeler-15.0.0-x86_64.AppImage";
+          name = "luna-modeler-15.0.0.AppImage";
+          hash = "sha256-v2LuxuGdAZkBsZhwrQu/I0AGdOtzN+ALyeKaWb/ni3o=";
         };
       };
     in ''

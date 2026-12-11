@@ -28,9 +28,6 @@
     theme = "breeze";
   };
 
-  # Required for Plymouth to work properly with LUKS
-  boot.initrd.systemd.enable = true;
-
   # Enable silent boot for cleaner Plymouth experience
   boot.kernelParams = [
     "quiet"
@@ -39,7 +36,6 @@
   ];
 
   boot.consoleLogLevel = 0;
-  boot.initrd.verbose = false;
 
   # Hibernation configuration
   boot.resumeDevice = "/dev/disk/by-label/nixos";

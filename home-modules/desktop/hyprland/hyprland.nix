@@ -102,16 +102,18 @@
         {
           monitor = "";
           size = "300, 75";
+          rounding = 0;
           outline_thickness = 4;
           dots_size = 0.2;
-          dots_spacing = 0.5;
+          dots_spacing = 0.6;
+          dots_rounding = 0;
           dots_center = true;
           inner_color = "rgba(26, 27, 38, 0.9)";
           outer_color = "rgba(187, 154, 247, 1)";
           font_color = "rgba(187, 154, 247, 1)";
           fade_on_empty = false;
           font_family = "JetBrains Mono Nerd Font Mono";
-          placeholder_text = "Password or Fingerprint ...";
+          placeholder_text = "Password ...";
           hide_input = false;
           position = "0, -300";
           halign = "center";
@@ -127,7 +129,7 @@
     settings = {
       general = {
         lock_cmd = "pidof hyprlock || hyprlock";
-        before_sleep_cmd = "loginctl lock-session; sleep 1";
+        before_sleep_cmd = "pidof hyprlock || (hyprlock --no-fade-in & sleep 1)";
         after_sleep_cmd = "hyprctl dispatch dpms on";
         ignore_dbus_inhibit = false;
       };

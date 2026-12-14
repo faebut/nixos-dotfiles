@@ -6,12 +6,12 @@
 }:
 stdenv.mkDerivation {
   pname = "gnome-shell-extension-searchlightng";
-  version = "unstable-2026-08-18";
+  version = "unstable-2026-10-27";
 
   src = fetchgit {
     url = "https://git.salix.host/salix/searchlightng.git";
-    rev = "fd336a92d51d4689d504667e4b02f145d30c5019";
-    hash = "sha256-I+I7OmO7U96E5hq3Fs0LswY6WslN4PBu/WC84CVlz8I=";
+    rev = "08d3e7c1ac5f95cb27c2cbbd202286c25fd5dbd5";
+    hash = "sha256-LT2bfLqnNsEbtZhJPf+RefdtvfnIiabssmOFciU48W0=";
   };
 
   nativeBuildInputs = [ glib ];

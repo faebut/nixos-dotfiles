@@ -633,11 +633,11 @@
     "nix-secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1785762411,
-        "narHash": "sha256-w44MZo4RLrH27FoCQobo2DHe/mrRPvaawWec9n2jjWI=",
+        "lastModified": 1797428965,
+        "narHash": "sha256-5fyOvWNOMWj6c1q5N9wbvsqp/OYvQYg9IiMrZqiXI2g=",
         "ref": "refs/heads/main",
-        "rev": "4a2e6ddd0922cc0ae5316e5c1536318486a063eb",
-        "revCount": 31,
+        "rev": "6ee52adc1f937281d80f133c0e39658ef9d35c11",
+        "revCount": 33,
         "type": "git",
         "url": "ssh://git@codeberg.org/faebut/nix-secrets.git"
       },

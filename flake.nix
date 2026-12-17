@@ -134,6 +134,7 @@
               ./home-modules/desktop/3dprinting
               ./home-modules/desktop/cad
               ./home-modules/desktop/photo
+              ./home-modules/desktop/optional/affinity.nix
               ./home-modules/desktop/hyprland
               ./home-modules/faebut/common
             ];
@@ -175,6 +176,7 @@
               ./home-modules/desktop
               ./home-modules/desktop/programming
               ./home-modules/desktop/cad
+              ./home-modules/desktop/optional/affinity.nix
               ./home-modules/desktop/gnome
               ./home-modules/desktop/cosmic
               ./home-modules/desktop/optional/smb-shares.nix

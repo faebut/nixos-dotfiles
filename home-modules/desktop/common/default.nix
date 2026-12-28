@@ -15,5 +15,6 @@
     ./smb-share.nix
     ./productivity.nix
     ./obsidian.nix
+    ./physcad.nix
   ];
 }

@@ -1,6 +1,5 @@
-{pkgs, unstablePkgs, ...}: {
+{pkgs, ...}: {
   home.packages = [
     pkgs.orca-slicer
-    unstablePkgs.lycheeslicer
   ];
 }

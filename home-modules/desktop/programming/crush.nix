@@ -12,8 +12,8 @@
       api_key = "$(cat ${config.sops.secrets.anthropic-api.path})";
       models = [
         {
-          id = "claude-opus-5-5";
-          name = "Claude Opus 5.5 (200k)";
+          id = "claude-opus-5-6";
+          name = "Claude Opus 5.6 (200k)";
           can_reason = true;
           context_window = 200000;
           cost_per_1m_in = 4;

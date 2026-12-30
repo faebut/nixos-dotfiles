@@ -92,6 +92,7 @@
               ./home-modules/common.nix
               ./home-modules/desktop
               ./home-modules/desktop/programming
+              ./home-modules/desktop/optional/physcad.nix
               ./home-modules/desktop/hyprland
               ./home-modules/faebut/common
             ];
@@ -135,6 +136,9 @@
               ./home-modules/desktop/cad
               ./home-modules/desktop/photo
               ./home-modules/desktop/optional/affinity.nix
+              ./home-modules/desktop/optional/blender.nix
+              ./home-modules/desktop/optional/deepnest.nix
+              ./home-modules/desktop/optional/physcad.nix
               ./home-modules/desktop/hyprland
               ./home-modules/faebut/common
             ];
